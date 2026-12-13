@@ -1,0 +1,14 @@
+{
+  "name": "makefun-u-bryanphan-bitcoin-next-friday-one-numb-20261213-aglg",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "make.fun bounty entry: Bitcoin Next Friday - one exact number, one sharp reason.",
+  "scripts": {
+    "start": "node main.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT"
+}
